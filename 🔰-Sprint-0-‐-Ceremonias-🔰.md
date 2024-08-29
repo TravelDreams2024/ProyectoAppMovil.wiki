@@ -65,3 +65,15 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 
 
 - [x] Plan de Trabajo: Continuar con la redacción del documento IEEE 830, enfocándonos en los requerimientos funcionales. Identificar y crear las primeras User Stories (US) basadas en el backlog. Configurar el sistema de branching en el repositorio de GitHub.
+
+.- [x] Bloqueadores: Falta de claridad en algunos requerimientos funcionales; se necesita más información del cliente.
+
+⭐*16/08/2024*
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
+- [x] Tareas Completadas: Se avanzó en la sección de requerimientos funcionales del documento IEEE 830. Se crearon y revisaron las primeras User Stories (US) en base al backlog. Se configuró el sistema de branching en GitHub, incluyendo ramas para desarrollo y producción.
+
+- [x] Plan de Trabajo: Continuar con la definición y documentación de los requerimientos no funcionales. Asignar tareas específicas a cada miembro del equipo para el desarrollo inicial de las User Stories. Realizar una revisión del backlog para identificar posibles ajustes o priorizaciones.
+
+- [x] Bloqueadores: Algunos requerimientos no funcionales no están del todo claros; es necesario discutir con el equipo.
