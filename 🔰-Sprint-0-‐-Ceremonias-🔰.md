@@ -88,3 +88,10 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 
 - [x] Bloqueadores: 👍
 
+⭐*21/08/2024* 
+
+⭐ Participantes: Claudio Fernandez ▪ Elias Oro ▪ Facundo Cascallares ▪ Juan Gabriel Soto Valenzuela ▪ Natalia González ▪ Romina Navarrete
+
+
+- [x] Tareas Completadas: Se finalizó la documentación de los requerimientos no funcionales en el documento IEEE 830.Se completaron las primeras tareas de desarrollo, según lo planificado en el sprint. Se realizó una revisión y actualización del backlog, incluyendo nuevas User Stories.
+
