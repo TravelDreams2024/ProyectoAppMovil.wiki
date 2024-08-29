@@ -31,3 +31,26 @@ Preparación Inicial
 - [x] Se debatió un poco sobre tecnologías de trabajo.
 
 - [x] Debate sobre las herramientas que se utilizarán en esta primera etapa.
+
+Definición del Proyecto
+
+Revisión del Backlog: El Product Owner presenta las historias de usuario o tareas pendientes.
+
+- [x] Priorización: Discusión y ajuste de la prioridad de las tareas.
+
+- [x] Estimación: El equipo de desarrollo estima el esfuerzo necesario para completar cada tarea.
+
+- [x] Asignación de Tareas: Distribución de tareas entre los miembros del equipo.
+
+- [x] Definición de Objetivos del Sprint: Establecer metas claras para el sprint actual.
+
+- [x] Discusión de Riesgos y Bloqueadores: Identificación de posibles impedimentos y estrategias para mitigarlos.
+
+- [x] Revisión del Plan: Confirmar que todos estén alineados con el plan de acción.
+
+</details>
+
+
+<details>
+
+<summary> 2. Daily Scrum (Reunión Diaria) </summary>
