@@ -112,4 +112,21 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 
 - [x] Bloqueadores: 👍
 
+⭐*26/08/2024*
 
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se realizaron las mejoras en el prototipo según lo planificado. Se implementaron varias User Stories adicionales, cumpliendo con los requerimientos funcionales y no funcionales. Se revisó y actualizó el documento IEEE 830 para reflejar los cambios en el proyecto.
+
+- [x] Plan de Trabajo: Iniciar la siguiente iteración de desarrollo, enfocándose en las funcionalidades avanzadas. Documentar cualquier nuevo requerimiento o cambio que surja durante el desarrollo. Realizar pruebas iniciales de las funcionalidades implementadas para asegurar su correcto funcionamiento.
+
+- [x] Bloqueadores: 👍
+
+</details>
+
+
+<details>
+
+<summary> 3. Sprint Review (Revisión del Sprint) </summary>
+
+<u> *NOTA</u>:* Sabemos que durante la ceremonia Sprint Review se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
