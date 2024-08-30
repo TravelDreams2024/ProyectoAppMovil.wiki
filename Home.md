@@ -8,7 +8,6 @@
 * 💡 Definición del proyecto:
 El proyecto consiste en desarrollar una aplicación móvil que sirva como una extensión de una aplicación web ya existente. Esta aplicación móvil permitirá a los usuarios explorar una variedad de paquetes de viajes, presentados con una galería de imágenes que detalla los destinos y precios. Los clientes podrán iniciar sesión con sus credenciales, seleccionar sus opciones favoritas a través de un carrito de compras, y proceder a la compra utilizando su método de pago preferido.
 
-*
 ![banner](https://github.com/ccrrff2014/PruebasTravel/blob/1dd38318d3e7dade2ff29665402ce1c9488d37dd/NO%20BORRAR/Wiki%20Barra02.png)
 
 * Fernandez, Claudio Ranses.
