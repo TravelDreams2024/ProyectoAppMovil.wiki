@@ -95,3 +95,21 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 
 - [x] Tareas Completadas: Se finalizó la documentación de los requerimientos no funcionales en el documento IEEE 830.Se completaron las primeras tareas de desarrollo, según lo planificado en el sprint. Se realizó una revisión y actualización del backlog, incluyendo nuevas User Stories.
 
+
+- [x] Plan de Trabajo: Continuar con el desarrollo de las User Stories asignadas, enfocándose en la funcionalidad principal. Comenzar a documentar cualquier cambio en los requerimientos que surja durante el desarrollo. Preparar el maquetado en Figma.
+
+- [x] Bloqueadores: 👍
+
+⭐*23/08/2024*
+
+⭐ Participantes: Claudio Fernandez ▪ Emmanuel Cantarino ▪ Elias Oro ▪ Facundo Cascallares ▪ Juan Gabriel Soto Valenzuela ▪ Natalia González ▪ Romina Navarrete ▪ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se avanzó significativamente en el desarrollo de la funcionalidad principal del proyecto. Se documentaron los cambios realizados en los requerimientos, conforme surgieron nuevas necesidades. Se completó un primer prototipo básico y se discutieron mejoras para la próxima iteración.
+
+
+
+- [x] Plan de Trabajo: Refactorizar el código según los comentarios recibidos en la revisión del prototipo. Continuar con la implementación de las User Stories pendientes. Revisar el documento IEEE 830 para asegurarse de que todos los requerimientos estén alineados con el desarrollo.
+
+- [x] Bloqueadores: 👍
+
+
