@@ -130,3 +130,24 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 <summary> 3. Sprint Review (Revisión del Sprint) </summary>
 
 <u> *NOTA</u>:* Sabemos que durante la ceremonia Sprint Review se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
+⭐**27/08/2024**
+
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Tablero Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
+
+</details>
+
+<details>
+
+<summary> 4. Sprint Retrospective (Retrospectiva del Sprint) </summary>
+
+⭐**29/08/2024**
+
+⭐ _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
+
+Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
+
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva/5286168)
+
+</details>
