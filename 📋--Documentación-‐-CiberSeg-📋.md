@@ -86,7 +86,27 @@ Fundamentación: Los tokens seguros y con expiración limitan el tiempo durante 
 ### 5.2 Protección Contra Secuestro de Sesión
 Política: Implementar mecanismos para prevenir el secuestro de sesiones, como cookies seguras y regeneración de tokens.
 
+Vulnerabilidad/Ataque Prevenido: Protege contra el secuestro de sesión y accesos no autorizados.  
+Fundamentación: Las cookies seguras y la regeneración de tokens después de operaciones críticas ayudan a prevenir el secuestro de sesión y la exposición de datos sensibles.
 
+## 6. Cumplimiento de la Ley de Protección de Datos
+
+### 6.1 Recolección Mínima de Datos
+Política: Recoger solo los datos esenciales y minimizar la retención de datos personales.  
+Vulnerabilidad/Ataque Prevenido: Reduce el riesgo asociado con el almacenamiento prolongado de datos personales.  
+Fundamentación: Limitar la recolección y retención de datos personales ayuda a cumplir con las regulaciones y a proteger la privacidad de los usuarios.
+
+### 6.2 Consentimiento Informado
+Política: Obtener el consentimiento informado de los usuarios para la recolección y uso de sus datos.  
+Vulnerabilidad/Ataque Prevenido: Asegura que los usuarios estén al tanto y acepten el uso de sus datos, cumpliendo con regulaciones de protección de datos.  
+Fundamentación: El consentimiento informado es un requisito legal y ético que asegura la transparencia en la recolección y uso de datos personales.
+
+### 6.3 Política de Privacidad
+Política: Incluir un check box - "Acepto política de privacidad" en la actividad de registro.  
+Vulnerabilidad/Ataque Prevenido: Asegura que los usuarios acepten los términos y condiciones, cumpliendo con la normativa de protección de datos.  
+Fundamentación: Facilita que los usuarios conozcan y acepten la política de privacidad, mejorando la transparencia y el cumplimiento legal.
+
+## 7. Actualizaciones y Parches
 
 
 
