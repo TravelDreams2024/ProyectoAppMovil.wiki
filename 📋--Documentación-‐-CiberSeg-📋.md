@@ -64,6 +64,28 @@ Política: Utilizar técnicas de ofuscación de código para dificultar la ingen
 Vulnerabilidad/Ataque Prevenido: Reduce la capacidad de los atacantes para analizar y manipular el código fuente de la aplicación.  
 Fundamentación: La ofuscación complica la comprensión del código para los atacantes, dificultando la identificación de vulnerabilidades y la explotación de la aplicación.
 
+## 4. Monitoreo y Detección de Fraudes
+
+### 4.1 Análisis de Comportamiento
+Política: Implementar sistemas que monitoreen patrones de comportamiento sospechosos.  
+Vulnerabilidad/Ataque Prevenido: Detecta y previene actividades fraudulentas, como múltiples transacciones fallidas.  
+Fundamentación: El análisis de comportamiento ayuda a identificar anomalías y patrones sospechosos que podrían indicar intentos de fraude.
+
+### 4.2 Alertas en Tiempo Real (Notificaciones Push)
+Política: Configurar alertas para actividades inusuales.  
+Vulnerabilidad/Ataque Prevenido: Permite una respuesta rápida a intentos de fraude o ataques en curso.  
+Fundamentación: Las alertas en tiempo real ayudan a los equipos de seguridad a responder de manera proactiva a incidentes de seguridad.
+
+## 5. Gestión Segura de Sesiones
+
+### 5.1 Tokens de Sesión Seguros
+Política: Utilizar tokens seguros para la gestión de sesiones, con expiración después de un tiempo determinado.  
+Vulnerabilidad/Ataque Prevenido: Previene el secuestro de sesiones y el uso indebido de sesiones activas.  
+Fundamentación: Los tokens seguros y con expiración limitan el tiempo durante el cual un token es válido, reduciendo el riesgo de secuestro de sesión.
+
+### 5.2 Protección Contra Secuestro de Sesión
+Política: Implementar mecanismos para prevenir el secuestro de sesiones, como cookies seguras y regeneración de tokens.
+
 
 
 
