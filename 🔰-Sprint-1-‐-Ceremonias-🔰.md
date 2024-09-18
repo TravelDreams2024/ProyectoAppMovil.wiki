@@ -12,7 +12,7 @@
 Preparación Inicial
 ```
 
-- [x] Se procede a la creación de un drive para continuar cargando material de apollo para la capacitacion en paralelo del Equipo de Desarrollo.
+- [x] Se procede a la creación de un drive para continuar cargando material de apoyo para la capacitación en paralelo del Equipo de Desarrollo.
 
 - [x] Se creo encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión grupal para este sprint.
 
@@ -87,7 +87,7 @@ Refinar el diseño basado en la retroalimentación recibida en la revisión.
 
 - [x] Tareas Completadas: Se completó la sección de requerimientos funcionales en el documento IEEE 830. Se comenzó a trabajar en la definición de los requerimientos no funcionales. Se asignaron tareas a los miembros del equipo para comenzar el desarrollo de las primeras User Stories.
 
-- [x] Plan de Trabajo: Debate sobre algunas funciones secundarias de la aplicación que decidimos quitar (publicidad) para centrarnos en el funcionamiento concreto de loguearse, comprar productos (paquetes de viaje) y actualizar-agregar-eliminar stock de productos. Capacitacion del equipo de desarrollo para continuar avanzando, se determini una hoja de ruta para orientar al equipo, Repaso de POO, Android Studio, Java.
+- [x] Plan de Trabajo: Debate sobre algunas funciones secundarias de la aplicación que decidimos quitar (publicidad) para centrarnos en el funcionamiento concreto de loguearse, comprar productos (paquetes de viaje) y actualizar-agregar-eliminar stock de productos. Capacitación del equipo de desarrollo para continuar avanzando, se determino una hoja de ruta para orientar al equipo, Repaso de POO, Android Studio, Java.
 
 - [x] Bloqueadores: 👍
 
@@ -96,9 +96,9 @@ Refinar el diseño basado en la retroalimentación recibida en la revisión.
 ⭐ Participantes: Claudio Fernandez ▪ Elias Oro ▪ Facundo Cascallares ▪ Juan Gabriel Soto Valenzuela ▪ Natalia González ▪ Romina Navarrete
 
 
-- [x] Tareas Completadas: Se plantearon casos de prueba para realizar el testeo de la App.Se completaron las primeras tareas de desarrollo, según lo planificado en el sprint. Se realizó una revisión y actualización del backlog, incluyendo nuevas User Stories.Se continúa con la capacitacion del equipo de desarrolo (Especial interes en resiclerview, necesario para las listas).
+- [x] Tareas Completadas: Se plantearon casos de prueba para realizar el testeo de la App. Se completaron las primeras tareas de desarrollo, según lo planificado en el sprint. Se realizó una revisión y actualización del backlog, incluyendo nuevas User Stories. Se continúa con la capacitación del equipo de desarrollo (Especial interés en resiclerview, necesario para las listas).
 
 
-- [x] Plan de Trabajo: Se debatio con el equipo la implementacion de un Plan de Seguridad.
+- [x] Plan de Trabajo: Se debatió con el equipo la implementación de un Plan de Seguridad.
 
 - [x] Bloqueadores: 👍
