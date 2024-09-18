@@ -130,7 +130,26 @@ Política: Implementar auditorías regulares de seguridad.
 Vulnerabilidad/Ataque Prevenido: Asegura que todos los controles de seguridad estén funcionando correctamente.  
 Fundamentación: Las auditorías de seguridad revisan y verifican la efectividad de las políticas y controles de seguridad implementados.
 
+## 9. Protección Contra Ataques de Inyección
 
+### 9.1 Validación de Entradas del Usuario
+Política: Validar todas las entradas del usuario para prevenir inyecciones SQL u otros ataques de inyección.  
+Vulnerabilidad/Ataque Prevenido: Evita ataques que podrían manipular o robar datos de la base de datos.  
+Fundamentación: La validación adecuada de entradas previene la ejecución de comandos maliciosos dentro de la base de datos.
+
+### 9.2 Control de Integridad de la Aplicación
+Política: Implementar verificación de integridad del código y firmar digitalmente la aplicación.  
+Vulnerabilidad/Ataque Prevenido: Detecta modificaciones no autorizadas y asegura la integridad del código.  
+Fundamentación: La firma digital asegura que la aplicación no ha sido alterada y que proviene de una fuente confiable.
+
+### 9.3 Protección de API
+Política: Asegurar que todas las llamadas a APIs estén autenticadas y autorizadas, e implementar rate limiting.  
+Vulnerabilidad/Ataque Prevenido: Previene accesos no autorizados y ataques de fuerza bruta.  
+Fundamentación: La autenticación y autorización de APIs aseguran que solo los usuarios y servicios válidos puedan interactuar con la aplicación, mientras que el rate limiting mitiga ataques de fuerza bruta.
+
+## 10. Uso de Caracteres Especiales
+
+### 10.1 Contraseñas Fuertes
 
 
 
