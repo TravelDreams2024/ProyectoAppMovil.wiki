@@ -45,6 +45,25 @@ Política: Implementar Auth0 para la autenticación y autorización de usuarios.
 Vulnerabilidad/Ataque Prevenido: Auth0 ofrece protección contra ataques de phishing, fraude de identidad y permite la integración con múltiples proveedores de identidad.
 
 
+Fundamentación: Auth0 es una solución integral de gestión de identidades que proporciona autenticación multifactor (MFA), gestión de usuarios, y compatibilidad con estándares de seguridad como OAuth2 y OpenID Connect. Esto simplifica la implementación de seguridad robusta y la gestión de usuarios en comparación con una solución personalizada.
+
+### 2.3 JWT (JSON Web Tokens)
+Política: Utilizar JWT para la gestión de sesiones y autorización de usuarios.  
+Vulnerabilidad/Ataque Prevenido: JWT ayuda a prevenir el secuestro de sesión y el acceso no autorizado mediante la implementación de tokens firmados y cifrados.  
+Fundamentación: JWT es una técnica eficiente para la autenticación y autorización, proporcionando un formato compacto y autónomo para representar claims (afirmaciones) entre partes. Permite la verificación y decodificación del token sin la necesidad de una consulta continua a un servidor de autenticación. Es ideal para aplicaciones con requisitos de rendimiento y escalabilidad.
+
+### 2.4 Control de Acceso
+Política: Implementar un sistema de control de acceso para asegurar que los usuarios solo accedan a los recursos y funciones autorizados.  
+Vulnerabilidad/Ataque Prevenido: Previene el acceso no autorizado a funcionalidades y datos que no correspondan al rol del usuario.  
+Fundamentación: Asegura que los usuarios solo puedan acceder a recursos necesarios para su función, reduciendo el riesgo de exposición de datos sensibles.
+
+## 3. Protección Contra Ingeniería Inversa
+
+### 3.1 Ofuscación de Código
+Política: Utilizar técnicas de ofuscación de código para dificultar la ingeniería inversa.  
+Vulnerabilidad/Ataque Prevenido: Reduce la capacidad de los atacantes para analizar y manipular el código fuente de la aplicación.  
+Fundamentación: La ofuscación complica la comprensión del código para los atacantes, dificultando la identificación de vulnerabilidades y la explotación de la aplicación.
+
 
 
 
