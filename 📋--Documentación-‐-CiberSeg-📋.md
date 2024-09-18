@@ -108,6 +108,28 @@ Fundamentación: Facilita que los usuarios conozcan y acepten la política de pr
 
 ## 7. Actualizaciones y Parches
 
+### 7.1 Mantén la Aplicación Actualizada
+Política: Liberar actualizaciones y parches de seguridad regularmente.  
+Vulnerabilidad/Ataque Prevenido: Corrige vulnerabilidades conocidas y previene exploits basados en fallos de seguridad.  
+Fundamentación: Las actualizaciones periódicas ayudan a mantener la aplicación segura contra vulnerabilidades descubiertas y nuevas amenazas.
+
+### 7.2 Notificación de Seguridad
+Política: Informar a los usuarios sobre actualizaciones de seguridad importantes.  
+Vulnerabilidad/Ataque Prevenido: Asegura que los usuarios mantengan sus aplicaciones actualizadas y protegidas.  
+Fundamentación: Mantener a los usuarios informados sobre actualizaciones de seguridad mejora la protección general de la aplicación.
+
+## 8. Pruebas de Seguridad
+
+### 8.1 Pruebas de Penetración
+Política: Realizar pruebas de penetración periódicas.  
+Vulnerabilidad/Ataque Prevenido: Identifica y corrige vulnerabilidades antes de que puedan ser explotadas por atacantes.  
+Fundamentación: Las pruebas de penetración simulan ataques para evaluar la seguridad de la aplicación y detectar vulnerabilidades.
+
+### 8.2 Auditorías de Seguridad
+Política: Implementar auditorías regulares de seguridad.  
+Vulnerabilidad/Ataque Prevenido: Asegura que todos los controles de seguridad estén funcionando correctamente.  
+Fundamentación: Las auditorías de seguridad revisan y verifican la efectividad de las políticas y controles de seguridad implementados.
+
 
 
 
