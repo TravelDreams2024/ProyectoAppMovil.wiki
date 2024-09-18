@@ -37,3 +37,22 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 - [x] Asignación de Tareas: Distribución de tareas entre los miembros del equipo.
 
 - [x] Definición de Objetivos del Sprint: Establecer metas claras para el sprint actual.
+
+- [x] Discusión de Riesgos y Bloqueadores: Identificación de posibles impedimentos y estrategias para mitigarlos.
+
+- [x] Revisión del Plan: Confirmar que todos estén alineados con el plan de acción.
+
+- [x] Revisión del Documento IEEE 830:**
+Continuar la redacción de los requisitos no funcionales.
+Alinear el documento con el desarrollo actual.
+
+- [x] Configuración del Entorno de Desarrollo:**
+Establecer ramas en GitHub para desarrollo y producción.
+Crear el flujo de trabajo para gestionar ramas y commits.
+
+- [x] Prototipo y Diseño de la Aplicación:**
+Completar el prototipo inicial en Figma.
+Refinar el diseño basado en la retroalimentación recibida en la revisión.
+</details>
+
+<details>
