@@ -56,3 +56,23 @@ Refinar el diseño basado en la retroalimentación recibida en la revisión.
 </details>
 
 <details>
+
+<summary> 2. Daily Scrum (Reunión Diaria) </summary>
+
+<u> NOTA</u>:  Somos conscientes de que la Ceremonia Daily Scrum debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
+
+⭐02/09/2024
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se revisó y discutió el backlog inicial. Se continuó con la elaboración del documento IEEE 830, definiendo los objetivos y el alcance del proyecto. Se estableció la estructura básica para el proyecto en base al diseño realizado en figma.
+
+- [x] Plan de Trabajo: Continuar con la redacción del documento IEEE 830, enfocándonos en los requerimientos funcionales. Identificar y crear las primeras User Stories (US) basadas en el backlog para el Sprint 1. 
+
+.- [x] Bloqueadores: Falta de claridad en algunos requerimientos funcionales; se necesita más información del cliente.
+
+⭐04/09/2024
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
+- [x] Tareas Completadas: Se avanzó en la sección de requerimientos funcionales del documento IEEE 830.
