@@ -1,4 +1,4 @@
-# Plan de Seguridad para la aplicación Travel Dreams
+# Plan de Seguridad para la aplicación Travel Dreams.
 
 Este plan de seguridad cumple con la Ley de Protección de Datos Personales N° 25.326 de Argentina, asegurando que la recolección, tratamiento y almacenamiento de datos se realicen conforme a las regulaciones locales.
 
