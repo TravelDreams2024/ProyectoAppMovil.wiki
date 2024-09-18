@@ -150,7 +150,19 @@ Fundamentación: La autenticación y autorización de APIs aseguran que solo los
 ## 10. Uso de Caracteres Especiales
 
 ### 10.1 Contraseñas Fuertes
+Política: Requerir el uso de caracteres especiales (e.g., !, @, #, $, %) en contraseñas para mejorar su seguridad.  
+Vulnerabilidad/Ataque Prevenido: Aumenta la complejidad de las contraseñas, haciéndolas más difíciles de adivinar.  
+Fundamentación: Los caracteres especiales incrementan la dificultad de adivinar contraseñas en ataques automatizados.
 
+### 10.2 Validación de Datos
+Política: Validar y sanitizar caracteres especiales en entradas de usuario para prevenir ataques.  
+Vulnerabilidad/Ataque Prevenido: Protege contra manipulaciones maliciosas al manejar correctamente los caracteres especiales.  
+Fundamentación: La validación y escape adecuado de caracteres especiales previene ataques de inyección y asegura que el procesamiento de datos sea seguro.
+
+### 10.3 Botón de Arrepentimiento
+Política: Asegurar la disponibilidad del botón de arrepentimiento en la sección de reservas dentro de la app, garantizando que todas las solicitudes de cancelación estén autenticadas y autorizadas.  
+Vulnerabilidad/Ataque Prevenido: Previene el uso no autorizado del botón por parte de terceros o bots, y evita la cancelación masiva de reservas mediante ataques automatizados.  
+Fundamentación: La implementación del botón de arrepentimiento con autenticación asegura que solo los usuarios que realizaron la reserva o compra puedan solicitar su cancelación. Esto protege tanto a la empresa como a los consumidores de fraudes o abusos, garantizando un proceso seguro y conforme a la normativa legal vigente en protección al consumidor.
 
 
 
