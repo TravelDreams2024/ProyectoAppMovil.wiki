@@ -41,8 +41,9 @@ Asimismo, el plan incorpora las mejores prácticas de seguridad mediante la impl
 *Fundamentación:* MFA añade una capa adicional de seguridad, dificultando el acceso a usuarios no autorizados incluso si sus credenciales son comprometidas.
 
 ### 2.2 Auth0
-*Política:* Implementar Auth0 para la autenticación y autorización de usuarios.  
-*Vulnerabilidad/Ataque Prevenido:* Auth0 ofrece protección contra ataques de phishing, fraude de identidad y permite la integración con múltiples proveedores de identidad. 
+Política: Implementar Auth0 para la autenticación y autorización de usuarios.  
+Vulnerabilidad/Ataque Prevenido: Auth0 ofrece protección contra ataques de phishing, fraude de identidad y permite la integración con múltiples proveedores de identidad.
+
 
 
 
