@@ -19,3 +19,21 @@ Preparación Inicial
 - [x] Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto.
 
 - [x] Debate sobre la estética, y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la Aplicación Movil.
+
+- [x] Se rediseñaron algunos layout de la maqueta.
+
+- [x] Se debatió un poco sobre tecnologías de trabajo.
+
+- [x] Debate sobre las herramientas que se utilizarán en esta primera etapa.
+
+Definición del Proyecto
+
+Revisión del Backlog: El Product Owner presenta las historias de usuario o tareas pendientes.
+
+- [x] Priorización: Discusión y ajuste de la prioridad de las tareas.
+
+- [x] Estimación: El equipo de desarrollo estima el esfuerzo necesario para completar cada tarea.
+
+- [x] Asignación de Tareas: Distribución de tareas entre los miembros del equipo.
+
+- [x] Definición de Objetivos del Sprint: Establecer metas claras para el sprint actual.
