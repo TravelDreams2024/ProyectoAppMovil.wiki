@@ -117,3 +117,25 @@ Refinar el diseño basado en la retroalimentación recibida en la revisión.
 - [x] Plan de Trabajo: Cargar Plan de Seguridad establecido en la Wiki. Cargar los Casos de prueba preparados en el tablero kanban. 
 
 - [x] Bloqueadores: Problemas con la clonación de repositorio, faltan archivos.
+
+⭐16/09/2024
+
+⭐ Participantes: Claudio Fernandez ▪ Emmanuel Cantarino ▪ Elias Oro ▪ Facundo Cascallares ▪ Juan Gabriel Soto Valenzuela ▪ Natalia González ▪ Romina Navarrete ▪ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Continuamos realizando pruebas exaustivas en el repositorio, revertimos comits para intentar recuperar el repositorio. 
+
+- [x] Plan de Trabajo: Iniciar la siguiente iteración de desarrollo, enfocándose en las funcionalidades avanzadas. Documentar cualquier nuevo requerimiento o cambio que surja durante el desarrollo. Realizar pruebas iniciales de las funcionalidades implementadas para asegurar su correcto funcionamiento.
+
+- [x] Bloqueadores: 👍
+
+⭐16/09/2024
+
+⭐ Participantes: Claudio Fernandez ▪ Emmanuel Cantarino ▪ Elias Oro ▪ Facundo Cascallares ▪ Juan Gabriel Soto Valenzuela ▪ Natalia González ▪ Romina Navarrete ▪ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se restableció la integridad del Repositorio. 
+
+- [x] Plan de Trabajo: Continúa el desarrollo de activities. Se verifica la navegabilidad.  
+
+- [x] Bloqueadores: 👍
+
+</details>
