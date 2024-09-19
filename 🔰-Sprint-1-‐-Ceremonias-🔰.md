@@ -102,3 +102,18 @@ Refinar el diseño basado en la retroalimentación recibida en la revisión.
 - [x] Plan de Trabajo: Se debatió con el equipo la implementación de un Plan de Seguridad.
 
 - [x] Bloqueadores: 👍
+
+- [x] Tareas Completadas: Se avanzó significativamente en el desarrollo de la funcionalidad principal del proyecto. Se documentaron los cambios realizados en los requerimientos, conforme surgieron nuevas necesidades.
+ón del Plan de Seguridad. Se prosigue con el desarrollo de casos de prueba para testear la aplicación.
+
+- [x] Bloqueadores: Problemas con la clonación de repo, faltan archivos.
+
+⭐13/09/2024
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Plan de Seguridad establecido. Casos de prueba preparados. 
+
+- [x] Plan de Trabajo: Cargar Plan de Seguridad establecido en la Wiki. Cargar los Casos de prueba preparados en el tablero kanban. 
+
+- [x] Bloqueadores: Problemas con la clonación de repositorio, faltan archivos.
