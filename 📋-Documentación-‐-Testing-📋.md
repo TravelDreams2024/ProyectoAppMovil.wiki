@@ -1,5 +1,5 @@
 
-# Plan de Casos de Prueba de Testing para la aplicación
+# Plan de Casos de Prueba de Testing para la aplicación ☑️
 
 A continuación detallamos en el siguiente documento, los distintos casos de prueba para la aplicación de Travel Dreams en los diferentes escenarios de uso.
 Los mismos se irán actualizando en el transcurso de los sprints.
