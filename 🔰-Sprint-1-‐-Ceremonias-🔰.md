@@ -139,3 +139,31 @@ Refinar el diseño basado en la retroalimentación recibida en la revisión.
 - [x] Bloqueadores: 👍
 
 </details>
+
+<details>
+
+<summary> 3. Sprint Review (Revisión del Sprint) </summary>
+
+<u> NOTA</u>: Sabemos que durante la ceremonia Sprint Review se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
+⭐*17/09/2024*
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+Continuamos con el desarrollo de las Activities, navegabilidad y testeo de las mismas.
+Realizamos un video donde se muestra el recorrido de la app.
+
+</details>
+
+<details>
+
+<summary> 4. Sprint Retrospective (Retrospectiva del Sprint) </summary>
+
+⭐*18/09/2024*
+
+⭐ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+
+Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
+
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva%20de%20Sprint%201/5286884)
+
+</details>
