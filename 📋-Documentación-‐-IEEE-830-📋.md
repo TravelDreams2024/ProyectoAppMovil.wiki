@@ -1,5 +1,6 @@
 La definición clara de los requisitos de software es crucial para el éxito de nuestro proyecto. El estándar IEEE 830 nos ofrece un marco detallado y bien estructurado para desarrollar la Especificación de Requisitos de Software (SRS), permitiéndonos establecer las bases para un desarrollo coherente y alineado con los objetivos del proyecto.
 
+
 Te invitamos a explorar el documento IEEE 830 que estamos utilizando como referencia. Este documento no solo guiará nuestras decisiones técnicas y funcionales, sino que también asegurará que estamos cubriendo todos los aspectos críticos para el desarrollo de nuestra aplicación móvil.
 
 Visita aquí el IEEE 830 - Especificación de Requisitos de Software
