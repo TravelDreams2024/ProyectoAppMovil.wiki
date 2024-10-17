@@ -44,7 +44,6 @@ Asimismo, el plan incorpora las mejores prácticas de seguridad mediante la impl
 Política: Implementar Auth0 para la autenticación y autorización de usuarios.  
 Vulnerabilidad/Ataque Prevenido: Auth0 ofrece protección contra ataques de phishing, fraude de identidad y permite la integración con múltiples proveedores de identidad.
 
-
 Fundamentación: Auth0 es una solución integral de gestión de identidades que proporciona autenticación multifactor (MFA), gestión de usuarios, y compatibilidad con estándares de seguridad como OAuth2 y OpenID Connect. Esto simplifica la implementación de seguridad robusta y la gestión de usuarios en comparación con una solución personalizada.
 
 ### 2.3 JWT (JSON Web Tokens)
