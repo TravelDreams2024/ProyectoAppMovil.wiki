@@ -50,7 +50,6 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 
 </details>
 
-
 <details>
 
 <summary> 2. Daily Scrum (Reunión Diaria) </summary>
