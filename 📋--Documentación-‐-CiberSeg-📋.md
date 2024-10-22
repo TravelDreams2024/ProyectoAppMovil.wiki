@@ -163,5 +163,39 @@ Política: Asegurar la disponibilidad del botón de arrepentimiento en la secci�
 Vulnerabilidad/Ataque Prevenido: Previene el uso no autorizado del botón por parte de terceros o bots, y evita la cancelación masiva de reservas mediante ataques automatizados.  
 Fundamentación: La implementación del botón de arrepentimiento con autenticación asegura que solo los usuarios que realizaron la reserva o compra puedan solicitar su cancelación. Esto protege tanto a la empresa como a los consumidores de fraudes o abusos, garantizando un proceso seguro y conforme a la normativa legal vigente en protección al consumidor.
 
+## 11. Protección de Datos Sensibles
+### 11.1 Encriptación de Datos Sensibles
+**Política:** Implementar encriptación de datos sensibles almacenados en el dispositivo y en la nube.  
+**Vulnerabilidad/Ataque Prevenido:** Protege contra el acceso no autorizado y la exposición de datos sensibles.  
+**Fundamentación:** La encriptación de datos asegura que la información sensible, como la información de las tarjetas de crédito, esté protegida incluso si el almacenamiento se ve comprometido.
+
+### 11.2 Anonimización de Datos
+**Política:** Anonimizar datos personales siempre que sea posible.  
+**Vulnerabilidad/Ataque Prevenido:** Reduce el riesgo de exposición de datos personales en caso de una violación de seguridad.  
+**Fundamentación:** La anonimización de datos asegura que la información no se pueda rastrear a individuos específicos, protegiendo así la privacidad de los usuarios.
+
+## 12. Protección de la Privacidad del Usuario
+### 12.1 Derecho a la Rectificación
+**Política:** Permitir que los usuarios accedan y modifiquen su información personal almacenada en la aplicación.  
+**Vulnerabilidad/Ataque Prevenido:** Asegura que los datos incorrectos sean corregidos, protegiendo la integridad de la información.  
+**Fundamentación:** Permitir a los usuarios corregir su información personal es un derecho fundamental que mejora la confianza en la aplicación y asegura el cumplimiento de las regulaciones de protección de datos.
+
+### 12.2 Derecho a la Eliminación
+**Política:** Facilitar el proceso de eliminación de datos personales a solicitud del usuario.  
+**Vulnerabilidad/Ataque Prevenido:** Asegura que los datos personales sean eliminados de manera adecuada, reduciendo el riesgo de exposición no autorizada.  
+**Fundamentación:** Cumplir con el derecho de los usuarios a eliminar sus datos es esencial para garantizar la privacidad y la confianza en el manejo de información sensible.
+
+## 13. Respuesta a Incidentes de Seguridad
+### 13.1 Plan de Respuesta a Incidentes
+**Política:** Establecer un plan de respuesta a incidentes que detalle los pasos a seguir en caso de una violación de seguridad.  
+**Vulnerabilidad/Ataque Prevenido:** Permite una respuesta rápida y eficaz, minimizando el impacto de la violación.  
+**Fundamentación:** Un plan bien definido asegura que el equipo de seguridad esté preparado para manejar incidentes de manera eficiente y cumpliendo con las normativas de notificación.
+
+### 13.2 Notificación a Usuarios
+**Política:** Notificar a los usuarios en caso de una violación de datos que afecte su información personal.  
+**Vulnerabilidad/Ataque Prevenido:** Aumenta la transparencia y permite a los usuarios tomar medidas protectoras.  
+**Fundamentación:** La notificación rápida a los usuarios es esencial para mantener la confianza y permite a los afectados tomar acciones para proteger su información.
+
+
 
 
