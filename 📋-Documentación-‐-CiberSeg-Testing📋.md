@@ -1,5 +1,52 @@
-## Interrelación entre Ciberseguridad y Testing
+## Reformulacion de plan de seguridad
 
 Análisis detallado de la interrelación entre ciberseguridad y testing, con el objetivo de asegurar que las prácticas de testing estén alineadas con las políticas de seguridad establecidas para la aplicación TravelDreams. Se planificó al menos un caso de prueba por cada integrante del equipo, basado en las políticas de seguridad relevantes. Cada caso de prueba fue diseñado utilizando la plantilla de test case propuesta, garantizando que se abordaran aspectos críticos de la seguridad en cada fase del desarrollo.
 
 Además, se asignó una frecuencia de ejecución y responsables para cada prueba, permitiendo un enfoque sistemático en la validación de la seguridad de la aplicación. Esta integración de ciberseguridad en el proceso de testing no solo refuerza la robustez de la aplicación, sino que también contribuye a la creación de un entorno más seguro para los usuarios finales, cumpliendo con las normativas y mejores prácticas del sector.
+
+
+
+## 1. Transacciones Seguras (1.1)
+- **Política:** Implementar cifrado de extremo a extremo utilizando TLS/SSL.
+- **Prevención:** Protege contra la interceptación y el espionaje de datos durante la transmisión.
+- **Fundamentación:** Asegura la confidencialidad e integridad de la información.
+
+## 2. JWT (JSON Web Tokens) (2.3)
+- **Política:** Utilizar JWT para la gestión de sesiones y autorización de usuarios.
+- **Prevención:** Previene el secuestro de sesión y el acceso no autorizado.
+- **Fundamentación:** Proporciona un formato compacto y autónomo para la autenticación y autorización.
+
+## 3. Recolección Mínima de Datos (6.1)
+- **Política:** Recoger solo los datos esenciales y minimizar la retención de datos personales.
+- **Prevención:** Reduce el riesgo asociado con el almacenamiento prolongado de datos.
+- **Fundamentación:** Ayuda a cumplir con regulaciones y proteger la privacidad.
+
+## 4. Consentimiento Informado (6.2)
+- **Política:** Obtener el consentimiento informado de los usuarios para la recolección y uso de sus datos.
+- **Prevención:** Asegura que los usuarios estén al tanto y acepten el uso de sus datos.
+- **Fundamentación:** Requisito legal y ético que asegura la transparencia.
+
+## 5. Política de Privacidad (6.3)
+- **Política:** Incluir un checkbox para aceptar la política de privacidad en la actividad de registro.
+- **Prevención:** Asegura que los usuarios acepten los términos y condiciones.
+- **Fundamentación:** Facilita que los usuarios conozcan y acepten la política de privacidad.
+
+## 6. Contraseñas Fuertes (10.1)
+- **Política:** Requerir el uso de caracteres especiales en contraseñas.
+- **Prevención:** Aumenta la complejidad, dificultando la adivinanza.
+- **Fundamentación:** Mejora la seguridad frente a ataques automatizados.
+
+## 7. Validación de Entradas del Usuario (9.1)
+- **Política:** Validar todas las entradas del usuario para prevenir inyecciones SQL.
+- **Prevención:** Evita ataques que podrían manipular o robar datos de la base de datos.
+- **Fundamentación:** Previene la ejecución de comandos maliciosos.
+
+## 8. Validación de Datos (10.2)
+- **Política:** Validar y sanitizar caracteres especiales en entradas de usuario.
+- **Prevención:** Protege contra manipulaciones maliciosas.
+- **Fundamentación:** Previene ataques de inyección y asegura el procesamiento seguro.
+
+## 9. Botón de Arrepentimiento (10.3)
+- **Política:** Asegurar la disponibilidad del botón de arrepentimiento en la sección de reservas.
+- **Prevención:** Previene el uso no autorizado del botón y cancelaciones masivas.
+- **Fundamentación:** Asegura que solo los usuarios autorizados puedan cancelar reservas, protegiendo contra fraudes.
