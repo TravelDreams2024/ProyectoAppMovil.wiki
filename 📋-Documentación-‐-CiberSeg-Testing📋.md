@@ -51,4 +51,5 @@ Además, se asignó una frecuencia de ejecución y responsables para cada prueba
 - **Prevención:** Previene el uso no autorizado del botón y cancelaciones masivas.
 - **Fundamentación:** Asegura que solo los usuarios autorizados puedan cancelar reservas, protegiendo contra fraudes.
 
+Video De Ciberseguridad
 https://drive.google.com/file/d/1xs5fMQI12xAZDPbgE4AvUMLCKlYMA5OU/view?usp=sharing
