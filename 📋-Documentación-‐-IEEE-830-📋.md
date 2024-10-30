@@ -5,5 +5,7 @@ Te invitamos a explorar el documento IEEE 830 que estamos utilizando como refere
 
 Visita aquí el IEEE 830 - Especificación de Requisitos de Software
 
+[Documento.Semana.Tic._.Ferias.Tecnologicas.pdf](https://github.com/user-attachments/files/17536201/Documento.Semana.Tic._.Ferias.Tecnologicas.pdf)
+
 [Documento IEEE830](https://docs.google.com/document/d/1btes07CClfirLr0r7LsIkdWT3UdQsIC3IrYS4j0VoiA/edit?usp=sharing)
 
