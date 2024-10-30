@@ -59,4 +59,24 @@ https://drive.google.com/file/d/1UgAcsb5jyhc74nFQb6bNbysQPAxfK59W/view?usp=shari
 
 Este documento muestra la conexión entre las historias de usuario del proyecto y las políticas de seguridad que es necesario aplicar. También se abordan las políticas de seguridad que aunque no sean requeridas de forma explícita por los usuarios, deben ser incorporadas como parte de las buenas prácticas en ciberseguridad.
 
+#US01 - Bienvenida
+Rol: Usuario.
+Características: Página de bienvenida visualmente atractiva y con fácil acceso a las funcionalidades principales.
+Requerimiento de Seguridad: Protección de datos del usuario al iniciar la aplicación; control de acceso a elementos protegidos.
+
+#US07 - Ciberseguridad y Plan de Seguridad
+Rol: Administrador.
+Características: Desarrollar un plan de seguridad que contemple las políticas y procedimientos necesarios para proteger la aplicación.
+Requerimientos de Seguridad: Implementar medidas de seguridad adecuadas para proteger los datos sensibles de los usuarios y la infraestructura de la aplicación.
+
+#US10 - Seguridad en el pago
+Rol: Usuario.
+Características: Garantizar que el proceso de pago sea seguro y que la información financiera del usuario esté protegida.
+Requerimientos de Seguridad: Implementar cifrado y validación en las transacciones para prevenir fraudes y accesos no autorizados.
+
+#US16 - Implementación de Seguridad JWT
+Rol: Usuario.
+Características: Utilizar JSON Web Tokens (JWT) para la autenticación y autorización del usuario.
+Requerimientos de Seguridad: Asegurar que los tokens sean generados y verificados correctamente para evitar accesos no autorizados a las funcionalidades protegidas de la aplicación.
+
 
