@@ -37,3 +37,21 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 - [x] Revisión del Documento IEEE 830:**
 Continuar la redacción de los requisitos no funcionales.
 Alinear el documento con el desarrollo actual.
+
+- [x] Configuración del Entorno de Desarrollo:**
+Se decide que servicio se utilizara para alojar el Back End.
+Crear el flujo de trabajo para gestionar ramas y commits.
+
+</details>
+
+<details>
+
+<summary> 2. Daily Scrum (Reunión Diaria) </summary>
+
+<u> NOTA</u>:  Somos conscientes de que la Ceremonia Daily Scrum debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
+
+⭐25/09/2024
+
+⭐ Participantes: Claudio Fernandez ▪ Emmanuel Cantarino  ▪ Elias Oro ▪ Facundo Cascallares ▪ Juan Gabriel Soto Valenzuela ▪ Natalia González ▪ Romina Navarrete ▪ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se revisó y discutió el backlog inicial. Se continuó con la elaboración del documento IEEE 830, definiendo los objetivos y el alcance del proyecto. Se estableció la estructura básica para el proyecto en base al diseño realizado en Figma.
