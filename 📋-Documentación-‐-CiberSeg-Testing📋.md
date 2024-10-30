@@ -53,5 +53,5 @@ Además, se asignó una frecuencia de ejecución y responsables para cada prueba
 
 Video De Ciberseguridad 
  
-https://drive.google.com/file/d/1xs5fMQI12xAZDPbgE4AvUMLCKlYMA5OU/view?usp=sharing
+https://drive.google.com/file/d/1UgAcsb5jyhc74nFQb6bNbysQPAxfK59W/view?usp=sharing
 
