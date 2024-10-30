@@ -118,3 +118,18 @@ Crear el flujo de trabajo para gestionar ramas y commits.
 Continuamos con el desarrollo de las Activities, navegabilidad y testeo de las mismas.
 Realizamos un video donde se muestra el recorrido de la app.
 Excepcionalmente esta Ceremonia Review se presenta después de la Ceremonia Retrospectiva para coordinar con los tiempos propuestos por los Stakeholders al Product Owner .
+</details>
+
+<details>
+
+<summary> 4. Sprint Retrospective (Retrospectiva del Sprint) </summary>
+
+⭐30/10/2024
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
+
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva%20de%20Sprint%202/5411354)
+
+</details>
