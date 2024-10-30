@@ -55,3 +55,8 @@ Video De Ciberseguridad
  
 https://drive.google.com/file/d/1UgAcsb5jyhc74nFQb6bNbysQPAxfK59W/view?usp=sharing
 
+## Interelacion entre Historias de Usuario y Políticas de Seguridad en el Proyecto
+
+Este documento muestra la conexión entre las historias de usuario del proyecto y las políticas de seguridad que es necesario aplicar. También se abordan las políticas de seguridad que aunque no sean requeridas de forma explícita por los usuarios, deben ser incorporadas como parte de las buenas prácticas en ciberseguridad.
+
+
