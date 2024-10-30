@@ -69,3 +69,20 @@ Crear el flujo de trabajo para gestionar ramas y commits.
 - [x] Plan de Trabajo: Continuar con la definición y documentación de los requerimientos no funcionales. Asignar tareas específicas a cada miembro del equipo para el desarrollo inicial de las User Stories. Realizar una revisión del backlog para identificar posibles ajustes o priorizaciones.
 
 - [x] Bloqueadores: Algunos requerimientos no funcionales no están del todo claros; es necesario discutir con el equipo.
+
+⭐07/10/2024
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se completó la sección de requerimientos funcionales en el documento IEEE 830. Se comenzó a trabajar en la definición de los requerimientos no funcionales. Se asignaron tareas a los miembros del equipo para comenzar el desarrollo de las primeras User Stories.
+
+- [x] Plan de Trabajo: Debate sobre algunas funciones secundarias de la aplicación, para centrarnos en la parte lógica de loguearse, comprar productos (paquetes de viaje) y actualizar-agregar-eliminar stock de productos. Capacitación del equipo de desarrollo para continuar avanzando, se determino una hoja de ruta para orientar al equipo.
+
+- [x] Bloqueadores: 👍
+
+⭐11/10/2024 
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Se plantearon casos de prueba para realizar el testeo de la App. Se completaron las primeras tareas de desarrollo, según lo planificado en el sprint. Se realizó una revisión y actualización del backlog, incluyendo nuevas User Stories. Se continúa con la capacitación del equipo de desarrollo (Especial interés en recyclerview, necesario para las listas).
+
