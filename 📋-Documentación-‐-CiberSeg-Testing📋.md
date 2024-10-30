@@ -50,3 +50,5 @@ Además, se asignó una frecuencia de ejecución y responsables para cada prueba
 - **Política:** Asegurar la disponibilidad del botón de arrepentimiento en la sección de reservas.
 - **Prevención:** Previene el uso no autorizado del botón y cancelaciones masivas.
 - **Fundamentación:** Asegura que solo los usuarios autorizados puedan cancelar reservas, protegiendo contra fraudes.
+
+https://drive.google.com/file/d/1xs5fMQI12xAZDPbgE4AvUMLCKlYMA5OU/view?usp=sharing
