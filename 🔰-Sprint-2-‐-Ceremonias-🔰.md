@@ -86,3 +86,20 @@ Crear el flujo de trabajo para gestionar ramas y commits.
 
 - [x] Tareas Completadas: Se plantearon casos de prueba para realizar el testeo de la App. Se completaron las primeras tareas de desarrollo, según lo planificado en el sprint. Se realizó una revisión y actualización del backlog, incluyendo nuevas User Stories. Se continúa con la capacitación del equipo de desarrollo (Especial interés en recyclerview, necesario para las listas).
 
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas: Plan de Seguridad establecido Implementado correctamente en el Back End. Casos de prueba preparados. 
+
+- [x] Plan de Trabajo: Implementacion de Retrofit (HTTP client for Android and Java) y RecyclerView en la lógica de todas las Activities.
+
+- [x] Bloqueadores: 👍
+
+⭐20/10/2024
+
+⭐ Participantes: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] Tareas Completadas:  Implementación de Retrofit (HTTP client for Android and Java) y RecyclerView en la lógica de todas las Activities.
+
+- [x] Plan de Trabajo: Si bien se realizaron test durante el sprint, continuamos testeando la aplicación en búsqueda de errores.
+
+- [x] Bloqueadores: 👍
