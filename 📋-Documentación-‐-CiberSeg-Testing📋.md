@@ -61,8 +61,8 @@ Este documento muestra la conexión entre las historias de usuario del proyecto 
 
 #US01 - Bienvenida
 Rol: Usuario.
-Características: Página de bienvenida visualmente atractiva y con fácil acceso a las funcionalidades principales.
-Requerimiento de Seguridad: Protección de datos del usuario al iniciar la aplicación; control de acceso a elementos protegidos.
+
+Características: La página de bienvenida de TravelDreams debe ser visualmente atractiva y ofrecer acceso directo a las funcionalidades principales, como explorar destinos y ver el carrito de compras. Además, debe incluir un botón visible para "Registrarse" o "Iniciar Sesión", ya que el registro es necesario para acceder a las funciones personalizadas y protegidas de la aplicación.
 
 #US07 - Ciberseguridad y Plan de Seguridad
 Rol: Administrador.
