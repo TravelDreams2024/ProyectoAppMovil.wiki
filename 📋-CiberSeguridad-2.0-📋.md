@@ -1,4 +1,4 @@
-## Reformulacion de plan de seguridad
+## Reformulacion de plan de seguridad aplicado al proyecto Travel Dreams
 
 Análisis detallado de la interrelación entre ciberseguridad y testing, con el objetivo de asegurar que las prácticas de testing estén alineadas con las políticas de seguridad establecidas para la aplicación TravelDreams. Se planificó al menos un caso de prueba por cada integrante del equipo, basado en las políticas de seguridad relevantes. Cada caso de prueba fue diseñado utilizando la plantilla de test case propuesta, garantizando que se abordaran aspectos críticos de la seguridad en cada fase del desarrollo.
 
