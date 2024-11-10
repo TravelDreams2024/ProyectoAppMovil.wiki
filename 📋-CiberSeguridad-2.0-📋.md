@@ -44,6 +44,8 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
   - **Tecnologías de Mitigación de Riesgos**: Uso de ASLR y NX para proteger la memoria del sistema.
   - **Permisos del Sistema**: Android solicita permisos explícitos del usuario antes de acceder a funciones sensibles.
 - **Conclusión**: Estas medidas aseguran un entorno seguro y confiable para los usuarios.
+![docoficial](https://github.com/user-attachments/assets/ad055461-8940-4d11-9ec2-e229eceb9ddc)
+
 
 ### 3. Protección contra Ataques de Fuerza Bruta y Seguridad de Credenciales
 - **Política**: Medidas para proteger las cuentas de usuario contra ataques de fuerza bruta, incluyendo contraseñas fuertes, bloqueo tras intentos fallidos y autenticación JWT con expiración.
@@ -75,6 +77,7 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
   - **Autenticación JWT**: Proceso de autenticación de sesiones seguras.
   - **Autorización Basada en Roles**: Controla el acceso a funciones sensibles según el rol del usuario.
 - **Conclusión**: Este sistema garantiza el acceso seguro a los recursos de la aplicación.
+![Correo - Usuario ya registrado](https://github.com/user-attachments/assets/83f8a428-a27d-428e-aa23-5d818d28ad55)![Registro - Un mensaje Indica Registro Exitoso y Direcciona a activity Login](https://github.com/user-attachments/assets/62019e47-dd55-4096-bf36-6bb3630b58c9)
 
 ### 7. Respaldo de Datos (Backup)
 - **Objetivo**: Asegurar la disponibilidad, integridad y recuperación de datos críticos mediante una estrategia de respaldo programada.
