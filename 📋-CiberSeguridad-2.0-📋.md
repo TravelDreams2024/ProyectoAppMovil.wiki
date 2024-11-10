@@ -1,6 +1,6 @@
-# Reformulacion de Plan de Seguridad - Proyecto Travel Dreams
+##  Reformulacion de Plan de Seguridad - Proyecto Travel Dreams
 
-## Objetivo
+###  Objetivo
 Este documento tiene como propósito establecer las políticas de seguridad y las prácticas de protección aplicadas en el proyecto **TravelDreams.** Estas políticas están diseñadas para cumplir con los tres pilares fundamentales de la ciberseguridad:
 - **Confidencialidad**: asegurando que la información de los usuarios esté protegida contra accesos no autorizados.
 - **Integridad**: manteniendo la precisión y consistencia de los datos.
