@@ -1,82 +1,93 @@
-## Reformulacion de plan de seguridad aplicado al proyecto Travel Dreams
+# Plan de Seguridad - Proyecto Travel Dreams
 
-Análisis detallado de la interrelación entre ciberseguridad y testing, con el objetivo de asegurar que las prácticas de testing estén alineadas con las políticas de seguridad establecidas para la aplicación TravelDreams. Se planificó al menos un caso de prueba por cada integrante del equipo, basado en las políticas de seguridad relevantes. Cada caso de prueba fue diseñado utilizando la plantilla de test case propuesta, garantizando que se abordaran aspectos críticos de la seguridad en cada fase del desarrollo.
+## Introducción
+Análisis detallado de la interrelación entre ciberseguridad y testing, con el objetivo de asegurar que las prácticas de testing estén alineadas con las políticas de seguridad establecidas para la aplicación **TravelDreams**. Se planificó al menos un caso de prueba por cada integrante del equipo, basado en las políticas de seguridad relevantes. Cada caso de prueba fue diseñado utilizando la plantilla de test case propuesta, garantizando que se abordaran aspectos críticos de la seguridad en cada fase del desarrollo.
 
 Además, se asignó una frecuencia de ejecución y responsables para cada prueba, permitiendo un enfoque sistemático en la validación de la seguridad de la aplicación. Esta integración de ciberseguridad en el proceso de testing no solo refuerza la robustez de la aplicación, sino que también contribuye a la creación de un entorno más seguro para los usuarios finales, cumpliendo con las normativas y mejores prácticas del sector.
 
+## Objetivo
+Este documento tiene como propósito establecer las políticas de seguridad y las prácticas de protección aplicadas en el proyecto **TravelDreams.** Estas políticas están diseñadas para cumplir con los tres pilares fundamentales de la ciberseguridad:
+- **Confidencialidad**: asegurando que la información de los usuarios esté protegida contra accesos no autorizados.
+- **Integridad**: manteniendo la precisión y consistencia de los datos.
+- **Disponibilidad**: garantizando que los servicios estén accesibles para los usuarios cuando los necesiten.
 
+Las políticas establecidas en este documento están alineadas con estándares internacionales, como las normas **ISO/IEC 27001** para la gestión de la seguridad de la información, y se ajustan a las mejores prácticas del sector para asegurar una protección continua frente a amenazas y preservar la integridad de los servicios.
 
-## 1. Transacciones Seguras (1.1)
-- **Política:** Implementar cifrado de extremo a extremo utilizando TLS/SSL.
-- **Prevención:** Protege contra la interceptación y el espionaje de datos durante la transmisión.
-- **Fundamentación:** Asegura la confidencialidad e integridad de la información.
+Las políticas implementadas en este plan de seguridad serán monitoreadas y auditadas de manera continua, con una revisión formal cada seis meses o inmediatamente después de cualquier incidente de seguridad. En caso de identificar vulnerabilidades o cambios significativos en los sistemas, las medidas de seguridad se actualizarán para asegurar el cumplimiento de las normativas vigentes y las mejores prácticas del sector.
 
-## 2. JWT (JSON Web Tokens) (2.3)
-- **Política:** Utilizar JWT para la gestión de sesiones y autorización de usuarios.
-- **Prevención:** Previene el secuestro de sesión y el acceso no autorizado.
-- **Fundamentación:** Proporciona un formato compacto y autónomo para la autenticación y autorización.
+### Procedimientos de Validación y Verificación
+Las pruebas de validación y verificación de las medidas de seguridad se llevarán a cabo en un plazo máximo de 30 días después de cada ciclo de revisión semestral. Estas pruebas incluirán:
+- Análisis de vulnerabilidades.
+- Pruebas de penetración.
+- Auditorías de configuración.
 
-## 3. Recolección Mínima de Datos (6.1)
-- **Política:** Recoger solo los datos esenciales y minimizar la retención de datos personales.
-- **Prevención:** Reduce el riesgo asociado con el almacenamiento prolongado de datos.
-- **Fundamentación:** Ayuda a cumplir con regulaciones y proteger la privacidad.
+El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar estas pruebas, evaluando, mitigando y reportando los riesgos identificados para asegurar la continuidad y protección de los servicios.
 
-## 4. Consentimiento Informado (6.2)
-- **Política:** Obtener el consentimiento informado de los usuarios para la recolección y uso de sus datos.
-- **Prevención:** Asegura que los usuarios estén al tanto y acepten el uso de sus datos.
-- **Fundamentación:** Requisito legal y ético que asegura la transparencia.
+## Políticas de Seguridad
 
-## 5. Política de Privacidad (6.3)
-- **Política:** Incluir un checkbox para aceptar la política de privacidad en la actividad de registro.
-- **Prevención:** Asegura que los usuarios acepten los términos y condiciones.
-- **Fundamentación:** Facilita que los usuarios conozcan y acepten la política de privacidad.
+### 1. Seguridad de Registro de Usuarios con Aceptación de Políticas de Privacidad
+- **Política**: **TravelDreams** garantiza que los usuarios comprendan y acepten las políticas de privacidad antes de acceder a las funcionalidades personalizadas de la aplicación.
+- **Objetivo**: Proteger la privacidad de los usuarios y minimizar el riesgo de malentendidos al asegurar que comprendan y acepten las políticas de privacidad desde el momento de su registro.
+- **Proceso de Aceptación**: 
+    - El registro solo será posible después de que el usuario marque un checkbox de aceptación de las políticas de privacidad.
+    - La política de privacidad se presentará en una pantalla estática donde el usuario podrá leer el contenido completo.
+- **Control de Registro**: El botón "Registrarse" permanecerá deshabilitado hasta que el checkbox de aceptación esté marcado.
+- **Verificación de Consentimiento**: Al presionar "Registrarse", la aplicación validará que el checkbox esté marcado.
+- **Conclusión**: El estado de aceptación de las políticas de privacidad será registrado en los logs internos del sistema.
+![CheckBox - Politica de Privacidad](https://github.com/user-attachments/assets/dd3163c6-16dd-4574-bedf-fa8a11aa3223)
 
-## 6. Contraseñas Fuertes (10.1)
-- **Política:** Requerir el uso de caracteres especiales en contraseñas.
-- **Prevención:** Aumenta la complejidad, dificultando la adivinanza.
-- **Fundamentación:** Mejora la seguridad frente a ataques automatizados.
+![Sin título](https://github.com/user-attachments/assets/89414f0e-43d2-43eb-bd24-652fa6d5f485)
 
-## 7. Validación de Entradas del Usuario (9.1)
-- **Política:** Validar todas las entradas del usuario para prevenir inyecciones SQL.
-- **Prevención:** Evita ataques que podrían manipular o robar datos de la base de datos.
-- **Fundamentación:** Previene la ejecución de comandos maliciosos.
+### 2. Protección de Datos y Aislamiento en TravelDreams
+- **Política**: Implementación de medidas de seguridad basadas en las características integradas de **Android** para garantizar la protección de los datos del usuario y la integridad del sistema.
+- **Objetivo**: Asegurar que la aplicación **TravelDreams** se ejecute en un entorno seguro, protegiendo los datos del usuario.
+- **Condiciones**:
+  - **Aislamiento de Aplicaciones**: Android ejecuta cada aplicación en un entorno aislado.
+  - **Tecnologías de Mitigación de Riesgos**: Uso de ASLR y NX para proteger la memoria del sistema.
+  - **Permisos del Sistema**: Android solicita permisos explícitos del usuario antes de acceder a funciones sensibles.
+- **Conclusión**: Estas medidas aseguran un entorno seguro y confiable para los usuarios.
 
-## 8. Validación de Datos (10.2)
-- **Política:** Validar y sanitizar caracteres especiales en entradas de usuario.
-- **Prevención:** Protege contra manipulaciones maliciosas.
-- **Fundamentación:** Previene ataques de inyección y asegura el procesamiento seguro.
+### 3. Protección contra Ataques de Fuerza Bruta y Seguridad de Credenciales
+- **Política**: Medidas para proteger las cuentas de usuario contra ataques de fuerza bruta, incluyendo contraseñas fuertes, bloqueo tras intentos fallidos y autenticación JWT con expiración.
+- **Objetivo**: Proteger las credenciales y seguridad de las cuentas de usuario.
+- **Condición**:
+    - Las contraseñas deben cumplir con requisitos de complejidad.
+    - Limitación en intentos fallidos.
+    - Tokens JWT con tiempo de expiración.
+- **Conclusión**: Estas medidas minimizan el riesgo de ataques de fuerza bruta.
 
-## 9. Botón de Arrepentimiento (10.3)
-- **Política:** Asegurar la disponibilidad del botón de arrepentimiento en la sección de reservas.
-- **Prevención:** Previene el uso no autorizado del botón y cancelaciones masivas.
-- **Fundamentación:** Asegura que solo los usuarios autorizados puedan cancelar reservas, protegiendo contra fraudes.
+### 4. Seguridad contra Ataques Cross-Site Scripting (XSS)
+- **Objetivo**: Prevenir ataques XSS y proteger datos sensibles.
+- **Condición de Seguridad**:
+  - **Backend**: Los datos ingresados son sanitizados y validados.
+  - **Frontend**: Validación y sanitización de datos antes de ser enviados al backend.
+  - **Manejo de Errores**: Mensajes de error controlados para evitar revelación de información técnica.
+- **Conclusión**: Estas prácticas minimizan significativamente el riesgo de ataques XSS.
 
-Video De Ciberseguridad 
- 
-https://drive.google.com/file/d/1UgAcsb5jyhc74nFQb6bNbysQPAxfK59W/view?usp=sharing
+### 5. Prevención de Secuestro de Sesión
+- **Objetivo**: Prevenir el acceso no autorizado a las cuentas de usuario mediante autenticación segura.
+- **Condiciones**:
+  - **Tokens JWT con Expiración Rápida**: 30 minutos para tokens de acceso y 7 días para tokens de refresco.
+  - **Blacklist de Tokens**: Invalida tokens de refresco tras su uso.
+- **Conclusión**: La seguridad de las sesiones de usuario se refuerza, minimizando el riesgo de secuestro de sesión.
 
-## Interelacion entre Historias de Usuario y Políticas de Seguridad en el Proyecto
+### 6. Autenticación y Autorización
+- **Objetivo**: Asegurar la autenticación y control de acceso mediante autorización basada en roles.
+- **Condiciones**:
+  - **Autenticación JWT**: Proceso de autenticación de sesiones seguras.
+  - **Autorización Basada en Roles**: Controla el acceso a funciones sensibles según el rol del usuario.
+- **Conclusión**: Este sistema garantiza el acceso seguro a los recursos de la aplicación.
 
-Este documento muestra la conexión entre las historias de usuario del proyecto y las políticas de seguridad que es necesario aplicar. También se abordan las políticas de seguridad que aunque no sean requeridas de forma explícita por los usuarios, deben ser incorporadas como parte de las buenas prácticas en ciberseguridad.
+### 7. Respaldo de Datos (Backup)
+- **Objetivo**: Asegurar la disponibilidad, integridad y recuperación de datos críticos mediante una estrategia de respaldo programada.
+- **Directrices**:
+  - **Frecuencia de Respaldo**: Respaldo completo semanal y respaldos incrementales diarios.
+  - **Almacenamiento Seguro**: Respaldo almacenado en ubicaciones seguras.
+- **Conclusión**: La política de respaldo garantiza la continuidad del servicio y la protección de datos en caso de incidentes.
 
-#US01 - Bienvenida
-Rol: Usuario.
+---
 
-Características: La página de bienvenida de TravelDreams debe ser visualmente atractiva y ofrecer acceso directo a las funcionalidades principales, como explorar destinos y ver el carrito de compras. Además, debe incluir un botón visible para "Registrarse" o "Iniciar Sesión", ya que el registro es necesario para acceder a las funciones personalizadas y protegidas de la aplicación.
+**Equipo de Seguridad de TravelDreams**
 
-#US07 - Ciberseguridad y Plan de Seguridad
-Rol: Administrador.
-Características: Desarrollar un plan de seguridad que contemple las políticas y procedimientos necesarios para proteger la aplicación.
-Requerimientos de Seguridad: Implementar medidas de seguridad adecuadas para proteger los datos sensibles de los usuarios y la infraestructura de la aplicación.
-
-#US10 - Seguridad en el pago
-Rol: Usuario.
-Características: Garantizar que el proceso de pago sea seguro y que la información financiera del usuario esté protegida.
-Requerimientos de Seguridad: Implementar cifrado y validación en las transacciones para prevenir fraudes y accesos no autorizados.
-
-#US16 - Implementación de Seguridad JWT
-Rol: Usuario.
-Características: Utilizar JSON Web Tokens (JWT) para la autenticación y autorización del usuario.
-Requerimientos de Seguridad: Asegurar que los tokens sean generados y verificados correctamente para evitar accesos no autorizados a las funcionalidades protegidas de la aplicación.
 
 
