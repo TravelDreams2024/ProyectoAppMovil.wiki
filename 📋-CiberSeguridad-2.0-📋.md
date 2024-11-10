@@ -50,8 +50,10 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
     - Limitación en intentos fallidos.
     - Tokens JWT con tiempo de expiración.
 - **Conclusión**: Estas medidas minimizan el riesgo de ataques de fuerza bruta.
+![Contraseña - Minimo 1 caracter especial](https://github.com/user-attachments/assets/19bd8cd4-7234-4833-bb9a-3de93387096a)![Contraseña - Minimo 1 Mayuscula Obligatoria](https://github.com/user-attachments/assets/ad6f8a88-45c9-4e25-bd91-c09940f2e0f3)
 
 ### 4. Seguridad contra Ataques Cross-Site Scripting (XSS)
+
 - **Objetivo**: Prevenir ataques XSS y proteger datos sensibles.
 - **Condición de Seguridad**:
   - **Backend**: Los datos ingresados son sanitizados y validados.
