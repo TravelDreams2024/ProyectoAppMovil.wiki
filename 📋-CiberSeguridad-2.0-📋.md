@@ -1,4 +1,4 @@
-# Plan de Seguridad - Proyecto Travel Dreams
+# Reformulacion de Plan de Seguridad - Proyecto Travel Dreams
 
 ## Objetivo
 Este documento tiene como propósito establecer las políticas de seguridad y las prácticas de protección aplicadas en el proyecto **TravelDreams.** Estas políticas están diseñadas para cumplir con los tres pilares fundamentales de la ciberseguridad:
@@ -90,6 +90,8 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
 Video De Ciberseguridad
 https://drive.google.com/file/d/1UgAcsb5jyhc74nFQb6bNbysQPAxfK59W/view?usp=sharing
 
+Planilla de Test Case InteRelacionado a Testing/Ciberseguridad
+https://docs.google.com/spreadsheets/d/18tT1w5peuAM6S60CgGOjVLsK8ywpWD9y/edit?usp=sharing&ouid=101068213612762199208&rtpof=true&sd=true
 
 
 
