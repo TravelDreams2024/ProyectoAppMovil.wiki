@@ -77,6 +77,7 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
   - **Autenticación JWT**: Proceso de autenticación de sesiones seguras.
   - **Autorización Basada en Roles**: Controla el acceso a funciones sensibles según el rol del usuario.
 - **Conclusión**: Este sistema garantiza el acceso seguro a los recursos de la aplicación.
+
 ![Correo - Usuario ya registrado](https://github.com/user-attachments/assets/83f8a428-a27d-428e-aa23-5d818d28ad55)![Registro - Un mensaje Indica Registro Exitoso y Direcciona a activity Login](https://github.com/user-attachments/assets/62019e47-dd55-4096-bf36-6bb3630b58c9)
 
 ### 7. Respaldo de Datos (Backup)
@@ -85,8 +86,10 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
   - **Frecuencia de Respaldo**: Respaldo completo semanal y respaldos incrementales diarios.
   - **Almacenamiento Seguro**: Respaldo almacenado en ubicaciones seguras.
 - **Conclusión**: La política de respaldo garantiza la continuidad del servicio y la protección de datos en caso de incidentes.
+![Apellido - Letras Acentos Apostrofes](https://github.com/user-attachments/assets/96f1c83f-db27-4031-9c45-a66caa529fbc)![Apellido - Minimo 3 Letras](https://github.com/user-attachments/assets/1579bfba-cb9b-4ae4-8d0d-33d54ec105ae)![Registro - No se permiten campos vacios](https://github.com/user-attachments/assets/33eda4b4-8beb-43d6-b717-429cb370994b)
 
 ---
+
 
 **Equipo de Seguridad de TravelDreams**
 
