@@ -1,10 +1,5 @@
 # Plan de Seguridad - Proyecto Travel Dreams
 
-## Introducción
-Análisis detallado de la interrelación entre ciberseguridad y testing, con el objetivo de asegurar que las prácticas de testing estén alineadas con las políticas de seguridad establecidas para la aplicación **TravelDreams**. Se planificó al menos un caso de prueba por cada integrante del equipo, basado en las políticas de seguridad relevantes. Cada caso de prueba fue diseñado utilizando la plantilla de test case propuesta, garantizando que se abordaran aspectos críticos de la seguridad en cada fase del desarrollo.
-
-Además, se asignó una frecuencia de ejecución y responsables para cada prueba, permitiendo un enfoque sistemático en la validación de la seguridad de la aplicación. Esta integración de ciberseguridad en el proceso de testing no solo refuerza la robustez de la aplicación, sino que también contribuye a la creación de un entorno más seguro para los usuarios finales, cumpliendo con las normativas y mejores prácticas del sector.
-
 ## Objetivo
 Este documento tiene como propósito establecer las políticas de seguridad y las prácticas de protección aplicadas en el proyecto **TravelDreams.** Estas políticas están diseñadas para cumplir con los tres pilares fundamentales de la ciberseguridad:
 - **Confidencialidad**: asegurando que la información de los usuarios esté protegida contra accesos no autorizados.
@@ -86,12 +81,16 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
   - **Frecuencia de Respaldo**: Respaldo completo semanal y respaldos incrementales diarios.
   - **Almacenamiento Seguro**: Respaldo almacenado en ubicaciones seguras.
 - **Conclusión**: La política de respaldo garantiza la continuidad del servicio y la protección de datos en caso de incidentes.
-![Apellido - Letras Acentos Apostrofes](https://github.com/user-attachments/assets/96f1c83f-db27-4031-9c45-a66caa529fbc)![Apellido - Minimo 3 Letras](https://github.com/user-attachments/assets/1579bfba-cb9b-4ae4-8d0d-33d54ec105ae)![Registro - No se permiten campos vacios](https://github.com/user-attachments/assets/33eda4b4-8beb-43d6-b717-429cb370994b)
+![Apellido - Letras Acentos Apostrofes](https://github.com/user-attachments/assets/96f1c83f-db27-4031-9c45-a66caa529fbc)![Apellido - Minimo 3 Letras](https://github.com/user-attachments/assets/1579bfba-cb9b-4ae4-8d0d-33d54ec105ae)![Registro - No se permiten campos vacios](https://github.com/user-attachments/assets/33eda4b4-8beb-43d6-b717-429cb370994b)![Apellido - Minimo 3 Letras](https://github.com/user-attachments/assets/d25eadc4-8194-48d7-be56-15d29dbd0521)![Nombre y Apellido - No pueden ser iguales](https://github.com/user-attachments/assets/622298e1-204a-4b7a-85d7-f42c9cbffc87)
+![Confirmar Contraseña - Las contraseñas deben ser iguales](https://github.com/user-attachments/assets/d71d854f-22df-4d59-a9bb-af0aef46a28d)
 
 ---
-
-
 **Equipo de Seguridad de TravelDreams**
+
+Video De Ciberseguridad
+https://drive.google.com/file/d/1UgAcsb5jyhc74nFQb6bNbysQPAxfK59W/view?usp=sharing
+
+
 
 
 
