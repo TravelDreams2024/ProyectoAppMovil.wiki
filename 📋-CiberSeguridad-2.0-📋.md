@@ -34,9 +34,7 @@ El **Equipo de Seguridad de TravelDreams** será el responsable de ejecutar esta
 - **Control de Registro**: El botón "Registrarse" permanecerá deshabilitado hasta que el checkbox de aceptación esté marcado.
 - **Verificación de Consentimiento**: Al presionar "Registrarse", la aplicación validará que el checkbox esté marcado.
 - **Conclusión**: El estado de aceptación de las políticas de privacidad será registrado en los logs internos del sistema.
-![CheckBox - Politica de Privacidad](https://github.com/user-attachments/assets/dd3163c6-16dd-4574-bedf-fa8a11aa3223)
-
-![Sin título](https://github.com/user-attachments/assets/89414f0e-43d2-43eb-bd24-652fa6d5f485)
+![CheckBox - Politica de Privacidad](https://github.com/user-attachments/assets/dd3163c6-16dd-4574-bedf-fa8a11aa3223)![Sin título](https://github.com/user-attachments/assets/89414f0e-43d2-43eb-bd24-652fa6d5f485)
 
 ### 2. Protección de Datos y Aislamiento en TravelDreams
 - **Política**: Implementación de medidas de seguridad basadas en las características integradas de **Android** para garantizar la protección de los datos del usuario y la integridad del sistema.
