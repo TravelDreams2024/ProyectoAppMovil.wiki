@@ -47,4 +47,3 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 
 **Imagen  ilustrativa**
-
