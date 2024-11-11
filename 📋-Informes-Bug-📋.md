@@ -49,3 +49,4 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 **Imagen  ilustrativa**
 
 [![Registro-Exitoso-falso.png](https://i.postimg.cc/BnRJ1qr8/Registro-Exitoso-falso.png)](https://postimg.cc/9DP66jFV)
+[![Apellido-Letras-Acentos-Apostrofes.png](https://i.postimg.cc/dQZm8nZL/Apellido-Letras-Acentos-Apostrofes.png)](https://postimg.cc/V51CwqR8)
