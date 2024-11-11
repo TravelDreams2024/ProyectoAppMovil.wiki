@@ -2,13 +2,14 @@
 
 
 ###  Informe de resolucion de bug 001
+
 ---
 
 **ID del Error**: BUG-TC006-001  
 **Título**: La aplicación permite la creación de cuentas con información no válida  
 **Estado**: Cerrado  
 **Fecha de Resolución**: 22/10/2024  
-**Solucionado por**: Homero   
+**Solucionado por**: Milena Giménez  
 
 **Descripción del Problema**:  
 
@@ -42,8 +43,8 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 - **Caso Aprobado**: El registro se realiza correctamente cuando el usuario ingresa información válida en todos los campos. Cualquier intento de registro con datos inválidos es rechazado.
   
-- **Caso Fallido**: Si se introducen números en los campos de nombre o apellido, aparece el mensaje: "El nombre y apellido no pueden incluir números." Si el DNI tiene una longitud incorrecta, el mensaje mostrado es: "El DNI debe tener la longitud adecuada." Si el correo electrónico no sigue el formato válido, se muestra: "El formato del correo electrónico es incorrecto."
-
+- **Caso Fallido**: Si se introducen números en los campos de nombre o apellido, aparece el mensaje: "El nombre y apellido no pueden incluir números." Si el DNI tiene una longitud incorrecta, el mensaje mostrado es: "El DNI debe tener la longitud adecuada." Si el correo electrónico no sigue el formato válido, se muestra: "El formato del correo electrónico es incorrecto.
 
 **Imagen  ilustrativa**
+
 [![Registro-Exitoso-falso.png](https://i.postimg.cc/NG6rxnDC/Registro-Exitoso-falso.png)](https://postimg.cc/Btv6SMd2)
