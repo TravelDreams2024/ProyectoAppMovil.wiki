@@ -55,18 +55,12 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 [![Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png](https://i.postimg.cc/x1nvV2xz/Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png)](https://postimg.cc/ykpg0wz1)
 
 [![Contrase-a-Minimo-1-caracter-especial.png](https://i.postimg.cc/NjD1gzSP/Contrase-a-Minimo-1-caracter-especial.png)](https://postimg.cc/w1tt206h)
-
 [![Contrase-a-Minimo-1-Mayuscula-Obligatoria.png](https://i.postimg.cc/QMMcVqrN/Contrase-a-Minimo-1-Mayuscula-Obligatoria.png)](https://postimg.cc/HrfrhXxF)
-
 [![Contrase-a-Usuario-Correcto.png](https://i.postimg.cc/rpYx4t81/Contrase-a-Usuario-Correcto.png)](https://postimg.cc/KKB1Sj3j)
 
 [![Correo-Usuario-ya-registrado.png](https://i.postimg.cc/Kz6TqS34/Correo-Usuario-ya-registrado.png)](https://postimg.cc/gXKrj7DP)
-
 [![Nombre-Letras-Acentos-Apostrofes.png](https://i.postimg.cc/rs5r7n5j/Nombre-Letras-Acentos-Apostrofes.png)](https://postimg.cc/QKxCTq4K)
-
-
 [![Nombre-Minimo-3-Letras.png](https://i.postimg.cc/L4PLqXGP/Nombre-Minimo-3-Letras.png)](https://postimg.cc/BtqXkqSZ)
-
 [![Nombre-y-Apellido-No-pueden-ser-iguales.png](https://i.postimg.cc/8PVWLGV0/Nombre-y-Apellido-No-pueden-ser-iguales.png)](https://postimg.cc/s1wvRtxY)
 
 
