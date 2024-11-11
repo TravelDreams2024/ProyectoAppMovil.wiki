@@ -48,4 +48,4 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 **Imagen  ilustrativa**
 
-[![Registro-Exitoso-falso.png](https://i.postimg.cc/NG6rxnDC/Registro-Exitoso-falso.png)](https://postimg.cc/Btv6SMd2)
+[![Travel-Dream-Registros2.png](https://i.postimg.cc/ydkhpyfp/Travel-Dream-Registros2.png)](https://postimg.cc/ftQ0JmQY)
