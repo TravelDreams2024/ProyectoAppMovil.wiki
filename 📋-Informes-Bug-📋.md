@@ -48,4 +48,3 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 **Imagen  ilustrativa**
 
-[![Travel-Dream-Registros2.png](https://i.postimg.cc/ydkhpyfp/Travel-Dream-Registros2.png)](https://postimg.cc/ftQ0JmQY)
