@@ -53,7 +53,6 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 [![Apellido-Minimo-3-Letras.png](https://i.postimg.cc/SN0LV8cV/Apellido-Minimo-3-Letras.png)](https://postimg.cc/kDctg21t)
 [![Check-Box-Politica-de-Privacidad.png](https://i.postimg.cc/zXnCQBjN/Check-Box-Politica-de-Privacidad.png)](https://postimg.cc/fJRStMpq)
 [![Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png](https://i.postimg.cc/x1nvV2xz/Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png)](https://postimg.cc/ykpg0wz1)
-
 [![Contrase-a-Minimo-1-caracter-especial.png](https://i.postimg.cc/NjD1gzSP/Contrase-a-Minimo-1-caracter-especial.png)](https://postimg.cc/w1tt206h)
 [![Contrase-a-Minimo-1-Mayuscula-Obligatoria.png](https://i.postimg.cc/QMMcVqrN/Contrase-a-Minimo-1-Mayuscula-Obligatoria.png)](https://postimg.cc/HrfrhXxF)
 [![Contrase-a-Usuario-Correcto.png](https://i.postimg.cc/rpYx4t81/Contrase-a-Usuario-Correcto.png)](https://postimg.cc/KKB1Sj3j)
