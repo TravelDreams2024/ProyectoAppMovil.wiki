@@ -1,6 +1,6 @@
 
 
-Aquí tienes una versión modificada del texto:
+Informe de Resolución de Bug 001
 
 ---
 
