@@ -8,7 +8,7 @@
 **ID del Error**: BUG-TC006-001  
 **Título**: La aplicación permite la creación de cuentas con información no válida  
 **Estado**: Cerrado  
-**Fecha de Resolución**: 22/10/2024  
+**Fecha de Resolución**: 28/10/2024  
 **Solucionado por**: TravelDreams
 
 **Descripción del Problema**:  
