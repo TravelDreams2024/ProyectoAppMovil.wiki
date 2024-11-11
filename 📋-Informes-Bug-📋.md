@@ -68,8 +68,8 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 ---
 
-**ID del Error**: BUG-TC001-001  
-**Título**: La aplicación permite la creación de cuentas con información no válida  
+**ID del Error**: BUG-TC002-002  
+**Título**: La aplicación.....   
 **Estado**: Cerrado  
 **Fecha de Resolución**: 26/10/2024  
 **Solucionado por**: TravelDreams
