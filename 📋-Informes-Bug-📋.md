@@ -47,3 +47,11 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 
 **Imagen  ilustrativa**
+
+[url=https://postimg.cc/Btv6SMd2][img]https://i.postimg.cc/Btv6SMd2/Registro-Exitoso-falso.png[/img][/url] [url=https://postimg.cc/V51CwqR8][img]https://i.postimg.cc/V51CwqR8/Apellido-Letras-Acentos-Apostrofes.png[/img][/url] [url=https://postimg.cc/kDctg21t][img]https://i.postimg.cc/kDctg21t/Apellido-Minimo-3-Letras.png[/img][/url] [url=https://postimg.cc/fJRStMpq][img]https://i.postimg.cc/fJRStMpq/Check-Box-Politica-de-Privacidad.png[/img][/url]
+
+[url=https://postimg.cc/ykpg0wz1][img]https://i.postimg.cc/ykpg0wz1/Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png[/img][/url] [url=https://postimg.cc/w1tt206h][img]https://i.postimg.cc/w1tt206h/Contrase-a-Minimo-1-caracter-especial.png[/img][/url] [url=https://postimg.cc/HrfrhXxF][img]https://i.postimg.cc/HrfrhXxF/Contrase-a-Minimo-1-Mayuscula-Obligatoria.png[/img][/url] [url=https://postimg.cc/KKB1Sj3j][img]https://i.postimg.cc/KKB1Sj3j/Contrase-a-Usuario-Correcto.png[/img][/url]
+
+[url=https://postimg.cc/qhrzkr2L][img]https://i.postimg.cc/qhrzkr2L/Contrase-a-Usuario-puede-revelar-contrase-a.png[/img][/url] [url=https://postimg.cc/gXKrj7DP][img]https://i.postimg.cc/gXKrj7DP/Correo-Usuario-ya-registrado.png[/img][/url] [url=https://postimg.cc/QKxCTq4K][img]https://i.postimg.cc/QKxCTq4K/Nombre-Letras-Acentos-Apostrofes.png[/img][/url] [url=https://postimg.cc/BtqXkqSZ][img]https://i.postimg.cc/BtqXkqSZ/Nombre-Minimo-3-Letras.png[/img][/url]
+
+[url=https://postimg.cc/s1wvRtxY][img]https://i.postimg.cc/s1wvRtxY/Nombre-y-Apellido-No-pueden-ser-iguales.png[/img][/url] [url=https://postimg.cc/hfvh4pQH][img]https://i.postimg.cc/hfvh4pQH/Registro-No-se-permiten-campos-vacios.png[/img][/url] [url=https://postimg.cc/F76zY3j1][img]https://i.postimg.cc/F76zY3j1/Registro-Un-mensaje-Indica-Registro-Exitoso-y-Direcciona-a-activity-Login.png[/img][/url] 
