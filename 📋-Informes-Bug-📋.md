@@ -48,20 +48,11 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 **Imagen  ilustrativa**
 
-[![Registro-Exitoso-falso.png](https://i.postimg.cc/BnRJ1qr8/Registro-Exitoso-falso.png)](https://postimg.cc/9DP66jFV)
-[![Apellido-Letras-Acentos-Apostrofes.png](https://i.postimg.cc/dQZm8nZL/Apellido-Letras-Acentos-Apostrofes.png)](https://postimg.cc/V51CwqR8)
-[![Apellido-Minimo-3-Letras.png](https://i.postimg.cc/SN0LV8cV/Apellido-Minimo-3-Letras.png)](https://postimg.cc/kDctg21t)
-[![Check-Box-Politica-de-Privacidad.png](https://i.postimg.cc/zXnCQBjN/Check-Box-Politica-de-Privacidad.png)](https://postimg.cc/fJRStMpq)
-[![Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png](https://i.postimg.cc/x1nvV2xz/Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png)](https://postimg.cc/ykpg0wz1)
-[![Contrase-a-Minimo-1-caracter-especial.png](https://i.postimg.cc/NjD1gzSP/Contrase-a-Minimo-1-caracter-especial.png)](https://postimg.cc/w1tt206h)
-[![Contrase-a-Minimo-1-Mayuscula-Obligatoria.png](https://i.postimg.cc/QMMcVqrN/Contrase-a-Minimo-1-Mayuscula-Obligatoria.png)](https://postimg.cc/HrfrhXxF)
-[![Contrase-a-Usuario-Correcto.png](https://i.postimg.cc/rpYx4t81/Contrase-a-Usuario-Correcto.png)](https://postimg.cc/KKB1Sj3j)
-[![Correo-Usuario-ya-registrado.png](https://i.postimg.cc/Kz6TqS34/Correo-Usuario-ya-registrado.png)](https://postimg.cc/gXKrj7DP)
+
+
+[![Contrase-a-Minimo-1-Mayuscula-Obligatoria.png](https://i.postimg.cc/QMMcVqrN/Contrase-a-Minimo-1-Mayuscula-Obligatoria.png)[![Contrase-a-Usuario-Correcto.png](https://i.postimg.cc/rpYx4t81/Contrase-a-Usuario-Correcto.png)
 [![Nombre-Letras-Acentos-Apostrofes.png](https://i.postimg.cc/rs5r7n5j/Nombre-Letras-Acentos-Apostrofes.png)](https://postimg.cc/QKxCTq4K)
-[![Nombre-Minimo-3-Letras.png](https://i.postimg.cc/L4PLqXGP/Nombre-Minimo-3-Letras.png)](https://postimg.cc/BtqXkqSZ)
-[![Nombre-y-Apellido-No-pueden-ser-iguales.png](https://i.postimg.cc/8PVWLGV0/Nombre-y-Apellido-No-pueden-ser-iguales.png)](https://postimg.cc/s1wvRtxY)
-[![Registro-No-se-permiten-campos-vacios.png](https://i.postimg.cc/KvrTNWGv/Registro-No-se-permiten-campos-vacios.png)](https://postimg.cc/hfvh4pQH)
-[![Registro-Un-mensaje-Indica-Registro-Exitoso-y-Direcciona-a-activity-Login.png](https://i.postimg.cc/vZYVSvT7/Registro-Un-mensaje-Indica-Registro-Exitoso-y-Direcciona-a-activity-Login.png)](https://postimg.cc/F76zY3j1)
+[![Registro-No-se-permiten-campos-vacios.png](https://i.postimg.cc/KvrTNWGv/Registro-No-se-permiten-campos-vacios.png)]
 
 
 ###  Informe de resolucion de bug 002 
