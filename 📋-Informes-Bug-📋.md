@@ -50,3 +50,4 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 
 [![Registro-Exitoso-falso.png](https://i.postimg.cc/BnRJ1qr8/Registro-Exitoso-falso.png)](https://postimg.cc/9DP66jFV)
 [![Apellido-Letras-Acentos-Apostrofes.png](https://i.postimg.cc/dQZm8nZL/Apellido-Letras-Acentos-Apostrofes.png)](https://postimg.cc/V51CwqR8)
+[![Apellido-Minimo-3-Letras.png](https://i.postimg.cc/SN0LV8cV/Apellido-Minimo-3-Letras.png)](https://postimg.cc/kDctg21t)
