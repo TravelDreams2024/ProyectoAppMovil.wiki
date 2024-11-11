@@ -64,13 +64,13 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 [![Registro-Un-mensaje-Indica-Registro-Exitoso-y-Direcciona-a-activity-Login.png](https://i.postimg.cc/vZYVSvT7/Registro-Un-mensaje-Indica-Registro-Exitoso-y-Direcciona-a-activity-Login.png)](https://postimg.cc/F76zY3j1)
 
 
-###  Informe de resolucion de bug 002
+###  Informe de resolucion de bug 002 
 
 ---
 
 **ID del Error**: BUG-TC002-002  
 **Título**: La aplicación.....   
-**Estado**: Cerrado  
+**Estado**: Abierto en proceso.  
 **Fecha de Resolución**: 26/10/2024  
 **Solucionado por**: TravelDreams
 
