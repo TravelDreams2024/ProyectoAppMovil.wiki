@@ -52,3 +52,4 @@ Durante la fase inicial de desarrollo del formulario de registro, no se aplicaro
 [![Apellido-Letras-Acentos-Apostrofes.png](https://i.postimg.cc/dQZm8nZL/Apellido-Letras-Acentos-Apostrofes.png)](https://postimg.cc/V51CwqR8)
 [![Apellido-Minimo-3-Letras.png](https://i.postimg.cc/SN0LV8cV/Apellido-Minimo-3-Letras.png)](https://postimg.cc/kDctg21t)
 [![Check-Box-Politica-de-Privacidad.png](https://i.postimg.cc/zXnCQBjN/Check-Box-Politica-de-Privacidad.png)](https://postimg.cc/fJRStMpq)
+[![Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png](https://i.postimg.cc/x1nvV2xz/Confirmar-Contrase-a-Las-contrase-as-deben-ser-iguales.png)](https://postimg.cc/ykpg0wz1)
