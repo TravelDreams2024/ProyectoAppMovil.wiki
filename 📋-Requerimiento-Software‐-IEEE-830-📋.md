@@ -1,3 +1,4 @@
+![banner](https://github.com/ccrrff2014/PruebasTravel/blob/8bf83e539b2d4d9bd06f2740e679fc9a92c0b2d9/NO%20BORRAR/Wiki%20Barra01b.png)
 La definición clara de los requisitos de software es crucial para el éxito de nuestro proyecto. El estándar IEEE 830 nos ofrece un marco detallado y bien estructurado para desarrollar la Especificación de Requisitos de Software (SRS), permitiéndonos establecer las bases para un desarrollo coherente y alineado con los objetivos del proyecto.
 
 
