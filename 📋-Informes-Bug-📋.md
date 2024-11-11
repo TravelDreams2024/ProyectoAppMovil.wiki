@@ -8,7 +8,7 @@ Informe de Resolución de Bug 001
 **Título**: La aplicación permite la creación de cuentas con información no válida  
 **Estado**: Cerrado  
 **Fecha de Resolución**: 22/10/2024  
-**Solucionado por**: Milena Giménez  
+**Solucionado por**: Homero   
 
 **Descripción del Problema**:  
 
