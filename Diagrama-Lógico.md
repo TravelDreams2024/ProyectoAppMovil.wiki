@@ -1,0 +1,2 @@
+
+![Diagrama Logico](https://github.com/user-attachments/assets/666bb1ee-286e-423a-bfcc-e97e02533f2c)
