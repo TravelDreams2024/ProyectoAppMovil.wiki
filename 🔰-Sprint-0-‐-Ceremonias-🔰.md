@@ -54,7 +54,7 @@ Revisión del Backlog: El Product Owner presenta las historias de usuario o tare
 <details>
 
 <summary> 2. Daily Scrum (Reunión Diaria) </summary>
-
+![banner](https://github.com/ccrrff2014/PruebasTravel/blob/1dd38318d3e7dade2ff29665402ce1c9488d37dd/NO%20BORRAR/Wiki%20Barra02.png)
 <u> *NOTA</u>:*  Somos conscientes de que la Ceremonia Daily Scrum debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
 
 ⭐*14/08/2024*
